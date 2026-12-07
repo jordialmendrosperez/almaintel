@@ -130,7 +130,8 @@ def translate(html, tmap, missing):
                     return a.group(0)
                 if key in tmap:
                     return f'{name}={quote}{htmllib.escape(tmap[key])}{quote}'
-                if key and re.search(r'[A-Za-z]{3}', key) and name != 'content':
+                is_text_meta = name == 'content' and re.search(r'(name|property)="(description|og:title|og:description|og:image:alt|twitter:title|twitter:description)"', tag)
+                if key and re.search(r'[A-Za-z]{3}', key) and (name != 'content' or is_text_meta):
                     missing.add(key)
                 return a.group(0)
             tag = re.sub(r'\b(' + '|'.join(ATTRS) + r')=(["\'])(.*?)\2', attr, tag)

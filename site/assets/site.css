@@ -9,3 +9,5 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 
 @media(min-width:601px) and (max-width:720px){.hero-grid{grid-template-columns:1fr;gap:35px}.hero h1{font-size:60px}.hero .lead{max-width:510px;font-size:17px}.hero-art{max-width:520px;width:100%}.ledger .money-row{flex-direction:row;align-items:center}.ledger .amount{font-size:48px}.ledger .money-row>p{max-width:180px}.hero .scope{font-size:12px}}
+
+.article-meta a{color:inherit;text-decoration:underline;text-underline-offset:2px}

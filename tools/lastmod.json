@@ -1,0 +1,170 @@
+{
+ "/alma.html": {
+  "hash": "6dfe15c7e960710f",
+  "date": "2026-10-28"
+ },
+ "/en/": {
+  "hash": "6952cd6c13e7501a",
+  "date": "2026-10-30"
+ },
+ "/en/clients/": {
+  "hash": "c50a2232194cf485",
+  "date": "2026-10-28"
+ },
+ "/en/clients/construction/": {
+  "hash": "78ffba1b600409a3",
+  "date": "2026-10-28"
+ },
+ "/en/clients/consumer-goods/": {
+  "hash": "db2a0d60ae30f13b",
+  "date": "2026-10-28"
+ },
+ "/en/clients/hospitality/": {
+  "hash": "12512c8b2e6c7578",
+  "date": "2026-10-28"
+ },
+ "/en/clients/manufacturing/": {
+  "hash": "dc98973028a5a8d1",
+  "date": "2026-10-28"
+ },
+ "/en/clients/public-agency/": {
+  "hash": "2d6ea8d76c286ae4",
+  "date": "2026-10-28"
+ },
+ "/en/contact/": {
+  "hash": "edddea25bf39ef5e",
+  "date": "2026-10-28"
+ },
+ "/en/examples/crm-with-context/": {
+  "hash": "4c060ee6f4b519da",
+  "date": "2026-10-28"
+ },
+ "/en/examples/from-document-to-record/": {
+  "hash": "2606f24d16899e5e",
+  "date": "2026-10-28"
+ },
+ "/en/examples/reports-in-context/": {
+  "hash": "21759ba049acdc9e",
+  "date": "2026-10-28"
+ },
+ "/en/how-we-work/": {
+  "hash": "8cc977dbd3ab7b56",
+  "date": "2026-10-28"
+ },
+ "/en/lab/": {
+  "hash": "e3a826938959cc99",
+  "date": "2026-10-28"
+ },
+ "/en/solutions/": {
+  "hash": "d6e5efdc8ef3f7e2",
+  "date": "2026-10-28"
+ },
+ "/en/team/": {
+  "hash": "4046d319320fb4a4",
+  "date": "2026-10-28"
+ },
+ "/en/working-notes/": {
+  "hash": "e0fa389aec36e271",
+  "date": "2026-10-30"
+ },
+ "/en/working-notes/merging-contacts/": {
+  "hash": "8725ffed25dd01cb",
+  "date": "2026-12-07"
+ },
+ "/en/working-notes/order-entry-simulator/": {
+  "hash": "65a2996e9b4b2475",
+  "date": "2026-12-07"
+ },
+ "/en/working-notes/payment-or-revenue/": {
+  "hash": "a1684490658b1163",
+  "date": "2026-12-07"
+ },
+ "/en/working-notes/reading-is-not-recording/": {
+  "hash": "0bd3e0c82315bb0a",
+  "date": "2026-12-07"
+ },
+ "/es/": {
+  "hash": "63955992db8ca1d9",
+  "date": "2026-12-07"
+ },
+ "/es/clientes/": {
+  "hash": "70de4df196703202",
+  "date": "2026-12-07"
+ },
+ "/es/clientes/construccion/": {
+  "hash": "d083955de5035933",
+  "date": "2026-10-28"
+ },
+ "/es/clientes/gran-consumo/": {
+  "hash": "4283a95b3ef6551a",
+  "date": "2026-10-28"
+ },
+ "/es/clientes/hosteleria/": {
+  "hash": "96b0aead068f7b05",
+  "date": "2026-10-28"
+ },
+ "/es/clientes/industria/": {
+  "hash": "03e5932722ca3ca7",
+  "date": "2026-10-28"
+ },
+ "/es/clientes/sector-publico/": {
+  "hash": "9fbf17acc3646c19",
+  "date": "2026-10-28"
+ },
+ "/es/como-trabajamos/": {
+  "hash": "2dec7a7e16619a7a",
+  "date": "2026-10-28"
+ },
+ "/es/contacto/": {
+  "hash": "87bb4aa92307a126",
+  "date": "2026-12-07"
+ },
+ "/es/ejemplos/del-documento-al-registro/": {
+  "hash": "976658c52ecdda15",
+  "date": "2026-10-28"
+ },
+ "/es/ejemplos/informes-con-contexto/": {
+  "hash": "875a3f8c798c0151",
+  "date": "2026-10-28"
+ },
+ "/es/ejemplos/un-crm-que-conserva-la-historia/": {
+  "hash": "bb68cca2704c3b65",
+  "date": "2026-10-28"
+ },
+ "/es/equipo/": {
+  "hash": "84031d2bfe59a7a4",
+  "date": "2026-12-07"
+ },
+ "/es/lab/": {
+  "hash": "95a4125b731a64e1",
+  "date": "2026-12-07"
+ },
+ "/es/mesa-de-trabajo/": {
+  "hash": "cf117c7536646a48",
+  "date": "2026-12-07"
+ },
+ "/es/mesa-de-trabajo/cobro-o-ingreso/": {
+  "hash": "4d50878f05dad742",
+  "date": "2026-12-07"
+ },
+ "/es/mesa-de-trabajo/fusionar-contactos/": {
+  "hash": "bdcefa5e98363ffe",
+  "date": "2026-12-07"
+ },
+ "/es/mesa-de-trabajo/leer-no-es-registrar/": {
+  "hash": "f0fc7dd376e47cf6",
+  "date": "2026-12-07"
+ },
+ "/es/soluciones/": {
+  "hash": "bb7cee3e748a7e6f",
+  "date": "2026-10-28"
+ },
+ "/privacy.html": {
+  "hash": "57eeec318c04f832",
+  "date": "2026-10-28"
+ },
+ "/terms.html": {
+  "hash": "3794d6941b9f67c1",
+  "date": "2026-10-28"
+ }
+}
