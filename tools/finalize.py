@@ -26,6 +26,7 @@ ORG = {
     'founder': [{'@type': 'Person', 'name': 'Sergio Miró', 'jobTitle': 'Co-founder and CEO'},
                 {'@type': 'Person', '@id': f'{DOMAIN}/#jordi-almendros', 'name': 'Jordi Almendros',
                  'jobTitle': 'Co-founder, Operations and Engineering', 'sameAs': ['https://www.linkedin.com/in/jordi-almendros/']}],
+    'sameAs': ['https://www.linkedin.com/company/113227467/'],
     'areaServed': [{'@type': 'Country', 'name': 'United States'}, {'@type': 'Country', 'name': 'Spain'}],
     'knowsAbout': ['AI implementation', 'Process automation', 'AI assistants', 'CRM integration', 'QuickBooks integration',
                    'Amazon to QuickBooks accounting', 'Data integration and reporting', 'Monday.com CRM', 'HubSpot'],
