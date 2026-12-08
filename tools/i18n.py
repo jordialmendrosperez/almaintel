@@ -156,7 +156,7 @@ def build(check_only=False):
         if en_path in SKIP_PAGES:
             continue
         es_url = es_path(en_path)
-        src = open(fp).read()
+        src = re.sub(r'<link rel="alternate" type="application/rss\+xml"[^>]*>', '', open(fp).read())  # finalize.py adds it
         src = with_alternates(with_switch(src, en_path, es_url, 'en'), en_path, es_url)
         if not check_only:
             open(fp, 'w').write(src)

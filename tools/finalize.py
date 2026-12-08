@@ -43,6 +43,7 @@ NOTE_PATH = re.compile(r'^/en/working-notes/[^/]+/$')
 LASTMOD_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lastmod.json')
 FEED_PATH = '/en/working-notes/feed.xml'
 FEED_LINK = f'<link rel="alternate" type="application/rss+xml" title="Alma Intel · Working notes" href="{FEED_PATH}">'
+RSS_LINK = re.compile(r'<link rel="alternate" type="application/rss\+xml"[^>]*>')
 INDEXNOW_KEY = '3b8f2c6e9a1d4f7b8c2e5a9d1f4b7c3e'
 
 
@@ -55,7 +56,7 @@ def stable(html):
     """Page content without the parts this script adds, to tell whether a page really changed."""
     html = re.sub(r'<!-- ga -->.*?<!-- /ga -->', '', html, flags=re.S)
     html = re.sub(r'<script type="application/ld\+json" id="ld-[a-z]+">.*?</script>', '', html, flags=re.S)
-    return html.replace(FEED_LINK, '')
+    return RSS_LINK.sub('', html)
 
 
 def pages():
@@ -84,12 +85,15 @@ for fp, path in pages():
     html = open(fp).read()
     if 'http-equiv="refresh"' in html:
         continue
+    # Favicon on every page (privacy and terms were missing it)
+    if 'rel="icon"' not in html:
+        html = html.replace('</head>', '<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"></head>', 1)
     # Google Analytics
     html = re.sub(r'<!-- ga -->.*?<!-- /ga -->', '', html, flags=re.S)
     html = html.replace('</head>', GA + '</head>', 1)
     # Structured data
     html = re.sub(r'<script type="application/ld\+json" id="ld-(org|faq|person|case)">.*?</script>', '', html, flags=re.S)
-    html = html.replace(FEED_LINK, '').replace('</head>', FEED_LINK + '</head>', 1)
+    html = RSS_LINK.sub('', html).replace('</head>', FEED_LINK + '</head>', 1)
     lang = 'es' if path.startswith('/es/') else 'en'
     if path in ('/en/', '/es/'):
         html = html.replace('</head>', ld('ld-org', dict(ORG, inLanguage=lang)) + '</head>', 1)
