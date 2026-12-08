@@ -1,6 +1,6 @@
 """Last build step: analytics, search engines and AI search.
 
-Adds Google Analytics to every page, structured data (organization, person, client cases, FAQ), and writes
+Adds Google Analytics and the HubSpot tracking code to every page, structured data (organization, person, client cases, FAQ), and writes
 robots.txt, sitemap.xml (lastmod from tools/lastmod.json, which changes only when a page does),
 the working-notes RSS feed, the IndexNow key and llms.txt. Safe to run again: it replaces what it added before.
 
@@ -15,6 +15,8 @@ TODAY = datetime.date.today().isoformat()
 # Pages that are not useful in search results
 NO_INDEX = re.compile(r'^/(index\.html|404\.html|en/404\.html|es/404\.html|en/ask/|en/for-you/|es/para-ti/)$')
 
+HS_PORTAL = '245179923'
+HS = f'<!-- hs --><script type="text/javascript" id="hs-script-loader" async defer src="https://js-na2.hs-scripts.com/{HS_PORTAL}.js"></script><!-- /hs -->'
 GA = (f'<!-- ga --><script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>'
       f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','{GA_ID}');</script><!-- /ga -->")
 
@@ -54,7 +56,7 @@ def meta(html, name):
 
 def stable(html):
     """Page content without the parts this script adds, to tell whether a page really changed."""
-    html = re.sub(r'<!-- ga -->.*?<!-- /ga -->', '', html, flags=re.S)
+    html = re.sub(r'<!-- (ga|hs) -->.*?<!-- /\1 -->', '', html, flags=re.S)
     html = re.sub(r'<script type="application/ld\+json" id="ld-[a-z]+">.*?</script>', '', html, flags=re.S)
     return RSS_LINK.sub('', html)
 
@@ -91,6 +93,9 @@ for fp, path in pages():
     # Google Analytics
     html = re.sub(r'<!-- ga -->.*?<!-- /ga -->', '', html, flags=re.S)
     html = html.replace('</head>', GA + '</head>', 1)
+    # HubSpot tracking: visits and sources of contacts and meetings in the CRM
+    html = re.sub(r'<!-- hs -->.*?<!-- /hs -->', '', html, flags=re.S)
+    html = html.replace('</head>', HS + '</head>', 1)
     # Structured data
     html = re.sub(r'<script type="application/ld\+json" id="ld-(org|faq|person|case)">.*?</script>', '', html, flags=re.S)
     html = RSS_LINK.sub('', html).replace('</head>', FEED_LINK + '</head>', 1)
